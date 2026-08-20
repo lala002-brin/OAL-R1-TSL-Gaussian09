@@ -1,0 +1,7 @@
+%chk=TSL_guess_default.chk
+%nprocshared=32
+%mem=28GB
+#p freq m062x/6-31g(d,p) scrf=(smd,solvent=dichloromethane) scf=(tight,maxcycle=2000) int=(grid=ultrafine) geom=allcheck guess=read
+
+TSL frequency verification from optimized checkpoint
+

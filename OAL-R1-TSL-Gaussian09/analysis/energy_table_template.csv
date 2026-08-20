@@ -1,0 +1,8 @@
+label,SCF_E_hartree,G_hartree,n_imaginary,notes
+OAL,,,0,
+R1,,,0,
+RC,,,0,
+TSL,,,1,
+IRC_reverse_endpoint,,,0,
+IRC_forward_endpoint,,,0,
+2a_Boc_reference,,,0,

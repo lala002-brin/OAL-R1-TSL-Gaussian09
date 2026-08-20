@@ -1,0 +1,10 @@
+%chk=reverse_endpoint.chk
+%nprocshared=32
+%mem=28GB
+#p opt freq m062x/6-31g(d,p) scrf=(smd,solvent=dichloromethane) scf=(tight,maxcycle=2000) int=(grid=ultrafine)
+
+reverse_endpoint: optimize IRC endpoint and verify minimum
+
+0 1
+<PASTE COORDINATES HERE>
+
